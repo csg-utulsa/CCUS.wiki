@@ -1,5 +1,18 @@
-## Neutral Tiles
+## Neutral/Natural Tiles
+* Road
+* Water
+* Beach
+* Woods
+* Field
 
 ## Carbon Producing Tiles
+* Home (small/medium/large?)
+* Factory
+* Parking Garage
+* Oil Pump
 
 ## CCUS Tiles
+* In-Air Capture Facility
+* Biofuel Plant
+* Underground Storage Pump
+* Tree Farm
