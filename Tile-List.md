@@ -1,5 +1,5 @@
 ## Neutral/Natural Tiles
-* Road
+* Road (straight, corner, intersection)
 * Water
 * Beach/Shore
 * Woods
