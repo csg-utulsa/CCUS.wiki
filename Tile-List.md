@@ -1,7 +1,7 @@
 ## Neutral/Natural Tiles
 * Road
 * Water
-* Beach
+* Beach/Shore
 * Woods
 * Field
 
