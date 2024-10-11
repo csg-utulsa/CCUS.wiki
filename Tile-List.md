@@ -1,18 +1,16 @@
-## Neutral/Natural Tiles
+## Tiles
 * Road (straight, corner, intersection)
 * Water
 * Beach/Shore
-* Woods
-* Field
+* Dirt (normal, grass growing)
+* Grass (normal, dying variant)
+* Tree (Oak, Pine, dead Oak, dead Pine)
+* House
+* Concrete
+* Carbon Sucker
+* Stump
+* Silo
+* Oil Rig
 
-## Carbon Producing Tiles
-* Home (small/medium/large?)
-* Factory
-* Parking Garage
-* Oil Pump
 
-## CCUS Tiles
-* In-Air Capture Facility
-* Biofuel Plant
-* Underground Storage Pump
-* Tree Farm
+
