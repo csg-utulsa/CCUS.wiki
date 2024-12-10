@@ -1,6 +1,7 @@
 ## Tiles
 * Road (straight, corner, intersection)
 * Water
+* Animated water
 * Beach/Shore
 * Dirt (normal, grass growing)
 * Grass (normal, dying variant)
