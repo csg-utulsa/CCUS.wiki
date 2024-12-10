@@ -1,1 +1,1 @@
-Template for research additions: Name of Carbon capturer/producer/storage, function, research links, what type of mechanic it would be in game (ie building, storage, machine), benefits/detriment
+Template for research additions: Name of Carbon capturer/producer/storage, function, research links, what type of mechanic it would be in game (ie building, storage, machine), benefits/detriments
