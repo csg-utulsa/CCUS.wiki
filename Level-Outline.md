@@ -44,5 +44,5 @@
 * Money
 
 </details>
-
+Loose level outline
 ![LevelOutline](https://github.com/user-attachments/assets/50c8b644-22ca-4af4-9610-8ea941cedd88)
