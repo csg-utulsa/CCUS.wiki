@@ -9,3 +9,5 @@ Throughout the game, players will be able to build out their city while learning
 - Side Quests to make people happy (e.g. community park development) 
 - Natural disaster that would cause a setback 
 - Integration of titles to interact with each other. 
+
+- Contact with future, share progress and updates. Percentages within the game determine the frequency and outcome of their progress. 
