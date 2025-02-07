@@ -107,7 +107,7 @@ PC or mobile device with moderate specifications to run Unity-based simulations.
 _If you aren’t currently using Unity and plan to use Unity in your project, describe how you intend to use Unity._
 Unity serves as the foundation for our simulation, enabling real-time visualization of carbon capture strategies and their impact. The engine is used to create dynamic environments, implement strategic gameplay, and integrate research-based data on carbon storage solutions.
 
-###5. Please describe briefly the technical challenges that your project is facing.
+### 5. Please describe briefly the technical challenges that your project is facing.
 _(e.g. FPS needs to be improved on lower-end devices, game is crashing, not sure how to best use Unity feature X)_
 A major challenge is ensuring that the simulation runs efficiently on lower-end hardware, making it accessible to a broad audience. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward.
 
