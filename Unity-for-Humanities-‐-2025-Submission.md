@@ -1,0 +1,103 @@
+## Team Overview
+**Company Name:** University of Tulsa - CSG
+**Website:** utulsa.edu/gaming
+
+### 1. Provide a brief biography, including your role on the project.
+_[Max 650 characters, approx. 100 words ]_
+
+
+
+### 2. Share links to 1-2 examples of your previous work:
+
+## Project Overview
+
+**Project Title:** 
+
+**Project X-Statment:**
+
+**Project Website:**
+
+**Project Platform:** PC , Mobile
+
+### 1. Which of the United Nations 17 Sustainable Development Goals (SDGs) does this project target?
+ - 13 Climate Change
+ - 11 Sustainable cities
+
+### 2. Project Summary: 
+_Guiding questions: Does the applicant explain why the project matters? Does the project appear unique/innovative? Is the project clear/easy to understand? Does this project grab your attention and inspire you? Is there a long-term vision for this project?
+[Max 1,250 characters, approx. 250 words]_
+
+
+### 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
+_Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]_
+
+
+### 4. Inclusion summary:
+_Guiding questions: Does the creators, the project, audience, or key stakeholders reflect a diversity of experiences and backgrounds? Does the project have a connection to the community and audience they are representing or serving through their work? Is distribution of the project accessible to the target audience? Does the project feel respectful and empowering to the target audience?
+[Max 1,250 characters, approx. 250 words]_
+
+
+### 5. Project budget:
+_Estimated total budget_
+
+
+### 6. Funding request:
+_How much funding are you requesting? (Maximum: $100,000 USD)_
+
+
+### 7. What stage of production is the project currently in?
+_Pre-Production, Production, Post-Production, Launched_
+
+
+### 8. Please describe your production stage in more detail. 
+_What milestones have you reached, and what are your next steps?_
+
+
+### 9. Anticipated project completion date:
+May 2026
+
+
+### 10. Key collaborators or organizational partners:
+_(For example, funders, fiscal sponsors, nonprofit partners, etc.)_
+
+
+### 11. If your project is not operated by a U.S. 501(c)(3) nonprofit, please name your fiscal sponsor here. 
+_Enter "N/A" if you are not a nonprofit and don't have a fiscal sponsor. If you don't have a fiscal sponsor, we will provide one for you._
+
+
+### 12. Please provide a link to a project sample, trailer, or walk-through:
+_Video sample should be no longer than 2-3 minutes. Please note: Please provide an accessible link. No password-protected links will be considered._ 
+
+### 13. Share a link to a PDF of your project pitch deck: 
+_Please note: Please provide an accessible link. No password-protected links will be considered._
+
+### 14. Has this project been supported by Unity for Humanity or Unity previously? 
+NA
+
+### 15. Has this project received any recognition or accolades? 
+_(e.g., SXSW, Games for Change, award festivals, etc.). Mention any awards, press release, or articles here._
+
+### 16. Has your project received financial support from any other organizations? 
+_If so, please name the organizations and the amount funded:_
+
+
+### 16. What Unity license are you using in creating this project?
+
+## Technical Overview
+
+### 1. What version of Unity are you working on for this project? 
+The project prototype was originally developed in Unity 2022, but will be migrating to Unity 6 LTS.
+
+### 2. What hardware is necessary for audiences to experience your project:T
+
+### 3. Please describe briefly the use of Unity in your project?
+_If you aren’t currently using Unity and plan to use Unity in your project, describe how you intend to use Unity._
+
+
+###4. Please describe briefly the technical challenges that your project is facing.
+_(e.g. FPS needs to be improved on lower-end devices, game is crashing, not sure how to best use Unity feature X)_
+
+
+
+
+
