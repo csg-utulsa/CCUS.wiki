@@ -13,3 +13,8 @@ Throughout the game, players will be able to build out their city while learning
 - Contact with future, share progress and updates. Percentages within the game determine the frequency and outcome of their progress. 
 
 - Tutorial a quick walk-through, after getting mission details. After tut, the future rep will tell the player that they only have 20 minutes to play. 
+- Planned sandbox (un-timed version) 
+- Milestone for tiles
+- Research for new technology, as the area grows. 
+- Keep scope focused. 
+- Balance money and happiness. Carbon solutions. 
