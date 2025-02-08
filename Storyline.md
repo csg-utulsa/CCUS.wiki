@@ -3,6 +3,7 @@ Mission you are assigned as a City manager to ensure that the carbon emissions a
 Within a 20-minute time frame, simulate a 20-year period that will represent the path to a more suitable future. The basis is to keep the carbon emissions neutral while keeping the community happy, creating a stable community in which people thrive and are active participants in the overall environmental impact of the community. 
 
 Throughout the game, players will be able to build out their city while learning about the effects of carbon and potential solutions that can be implemented to reduce carbon, all while keeping in mind the city budget and the happiness of the community. 
+
 ---
 The game blends city-building and resource management, challenging players to build a sustainable community while managing complex factors like carbon emissions, city budget, and community happiness.
 
