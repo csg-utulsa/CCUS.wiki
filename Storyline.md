@@ -14,6 +14,7 @@ The happiness of the community plays a crucial role: a satisfied population will
 Throughout the game, players will be introduced to educational content on CCUS, helping them weigh the pros and cons of different decisions, such as building a road, planting trees, or implementing various carbon capture solutions. Players will also receive messages from the future, offering feedback on how their choices have impacted the environment and the city’s future.
 
 While the game offers scalable gameplay, the current focus is to create a 20-minute experience that fits into a short educational session. Each playthrough is designed to provide quick yet impactful learning about the delicate balance between growth, happiness, and sustainability.
+
 ---
 
 - City budget, building, and cut costs, but community happiness adds to more population and tax dollars.
