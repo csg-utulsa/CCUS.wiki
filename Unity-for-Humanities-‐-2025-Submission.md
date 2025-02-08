@@ -4,7 +4,7 @@
 
 ### 1. Provide a brief biography, including your role on the project.
 _[Max 650 characters, approx. 100 words ]_
-
+I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
 
 ### 2. Share links to 1-2 examples of your previous work:
