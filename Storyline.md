@@ -3,7 +3,7 @@ Mission you are assigned as a City manager to ensure that the carbon emissions a
 Within a 20-minute time frame, simulate a 20-year period that will represent the path to a more suitable future. The basis is to keep the carbon emissions neutral while keeping the community happy, creating a stable community in which people thrive and are active participants in the overall environmental impact of the community. 
 
 Throughout the game, players will be able to build out their city while learning about the effects of carbon and potential solutions that can be implemented to reduce carbon, all while keeping in mind the city budget and the happiness of the community. 
-
+---
 The game blends city-building and resource management, challenging players to build a sustainable community while managing complex factors like carbon emissions, city budget, and community happiness.
 
 As players develop their city, they must make tough choices, balancing economic growth with environmental responsibility. For example, constructing roads helps connect the city’s residents, but roads also contribute to carbon emissions. Players must find creative solutions, like planting trees or implementing CCUS (Carbon Capture, Utilization, and Storage) technologies, to counteract emissions—but these solutions come with a cost.
@@ -12,6 +12,8 @@ The happiness of the community plays a crucial role: a satisfied population will
 
 Throughout the game, players will be introduced to educational content on CCUS, helping them weigh the pros and cons of different decisions, such as building a road, planting trees, or implementing various carbon capture solutions. Players will also receive messages from the future, offering feedback on how their choices have impacted the environment and the city’s future.
 
+While the game offers scalable gameplay, the current focus is to create a 20-minute experience that fits into a short educational session. Each playthrough is designed to provide quick yet impactful learning about the delicate balance between growth, happiness, and sustainability.
+---
 
 - City budget, building, and cut costs, but community happiness adds to more population and tax dollars.
 - Side Quests to make people happy (e.g. community park development) 
