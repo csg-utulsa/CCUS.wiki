@@ -1,4 +1,6 @@
-Welcome to the CCUS wiki!
+Welcome to the Clean World (previously CCUS) wiki!
+
+We are aiming to close out the project by April 2026.
 
 
-<img width="1280" height="708" alt="cleanworld2" src="https://github.com/user-attachments/assets/2db77c40-c170-433b-bff9-0c7aa475d5ca" />
+<img width="636" height="575" alt="cw3" src="https://github.com/user-attachments/assets/ffaba981-5d18-4291-8103-048a76b5cd44" />
