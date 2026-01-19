@@ -1,3 +1,2 @@
 Welcome to the CCUS wiki!
-![image](https://github.com/user-attachments/assets/52bafd28-c30a-413f-beae-022b6c72ad15)
-
+<img width="2427" height="616" alt="cleanworld" src="https://github.com/user-attachments/assets/73ff8209-0ff0-4e45-af1f-ea01a431e066" />
