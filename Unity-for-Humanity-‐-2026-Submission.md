@@ -1,5 +1,8 @@
-**Team Overview**
-_Company Name: _University of Tulsa, Department of Computer Simulation and Gaming (CSG) - CSG Website: utulsa.edu/gaming
+## **Team Overview**
+
+
+_Company Name: _University of Tulsa, Department of Computer Simulation and Gaming (CSG) 
+CSG Website: utulsa.edu/gaming
 
 1. Provide a brief biography, including your role on the project.
 [Max 650 characters, approx. 100 words ] 
@@ -28,69 +31,69 @@ Guiding questions: Does the applicant explain why the project matters? Does the 
 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
 Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]
 
-Our project aligns with UN Sustainable Development Goals by promoting climate education and sustainable urban planning. Through interactive gameplay, players will develop a deeper understanding of carbon management and the importance of CCUS in addressing climate change. The game is designed as a 20-minute learning module for outreach workshops, emphasizing engagement through simulation-based learning. Research has been conducted to ensure scientific accuracy, and we plan to incorporate data-driven feedback mechanisms to assess the educational impact on players.
+> >Our project aligns with UN Sustainable Development Goals by promoting climate education and sustainable urban planning. Through interactive gameplay, players will develop a deeper understanding of carbon management and the importance of CCUS in addressing climate change. The game is designed as a 20-minute learning module for outreach workshops, emphasizing engagement through simulation-based learning. Research has been conducted to ensure scientific accuracy, and we plan to incorporate data-driven feedback mechanisms to assess the educational impact on players.
 
 4. Inclusion summary:
 Guiding questions: Does the creators, the project, audience, or key stakeholders reflect a diversity of experiences and backgrounds? Does the project have a connection to the community and audience they are representing or serving through their work? Is distribution of the project accessible to the target audience? Does the project feel respectful and empowering to the target audience? [Max 1,250 characters, approx. 250 words]
 
-The project team comprises a diverse group of undergraduate University of Tulsa students with interdisciplinary backgrounds, ensuring multiple perspectives in development. Our target audience is fifth graders in public elementary schools in Oklahoma. The game will be freely available as an educational tool, ensuring accessibility for these learners in often underfunded areas. The project is designed to be culturally inclusive, providing insights into CCUS strategies implemented by various communities worldwide to battle climate change.
+> >The project team comprises a diverse group of undergraduate University of Tulsa students with interdisciplinary backgrounds, ensuring multiple perspectives in development. Our target audience is fifth graders in public elementary schools in Oklahoma. The game will be freely available as an educational tool, ensuring accessibility for these learners in often underfunded areas. The project is designed to be culturally inclusive, providing insights into CCUS strategies implemented by various communities worldwide to battle climate change.
 
 5. Project budget:
 
-Estimated total budget $75,000.
+> >Estimated total budget $75,000.
 
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
 
-$75,000.
+> >$75,000.
 
 7. What stage of production is the project currently in?
 
-Production.
+> >Production.
 
 8. Please describe your production stage in more detail.
 What milestones have you reached, and what are your next steps?
 
-We have completed a fully functional prototype that represents our vision for the project, it just needs balancing and refinement. The next steps involve expanding the technical framework to broaden the scope of the game, refining user interaction and implementing feedback received from play testers, and improving the educational narrative. Future milestones include reimaging the UI, visual style, and collecting more player feedback, specifically from our target audience.
+> >We have completed a fully functional prototype that represents our vision for the project, it just needs balancing and refinement. The next steps involve expanding the technical framework to broaden the scope of the game, refining user interaction and implementing feedback received from play testers, and improving the educational narrative. Future milestones include reimaging the UI, visual style, and collecting more player feedback, specifically from our target audience.
 
 9. Anticipated project completion date:
 
-May 2026
+> >May 2026
 
 10. Key collaborators or organizational partners:
 (For example, funders, fiscal sponsors, nonprofit partners, etc.)
 
-* Chevron (Initial Seed Funding)
-* Fab Lab Tulsa (Project Stakeholder & Outreach Partner)
+> >* Chevron (Initial Seed Funding)
+> >* Fab Lab Tulsa (Project Stakeholder & Outreach Partner)
 
 11. If your project is not operated by a U.S. 501(c)(3) nonprofit, please name your fiscal sponsor here.
 Enter "N/A" if you are not a nonprofit and don't have a fiscal sponsor. If you don't have a fiscal sponsor, we will provide one for you.
 
-N/A.
+> >N/A.
 
 12. Please provide a link to a project sample, trailer, or walk-through:
 Video sample should be no longer than 2-3 minutes. Please note: Please provide an accessible link. No password-protected links will be considered.
 
-Unedited proof of concept:
+> >Unedited proof of concept:
 
 13. Share a link to a PDF of your project pitch deck:
 Please note: Please provide an accessible link. No password-protected links will be considered.
 
-Not developed yet. 
+> >Not developed yet. 
 
 14. Has this project been supported by Unity for Humanity or Unity previously?
 
-No.
+> >No.
 
 15. Has this project received any recognition or accolades?
 (e.g., SXSW, Games for Change, award festivals, etc.). Mention any awards, press release, or articles here.
 
-No.
+> >No.
 
 16. Has your project received financial support from any other organizations?
 If so, please name the organizations and the amount funded:
 
-Chevron: Initial seed funding.
+> >Chevron: Initial seed funding.
 
 
 ***
@@ -100,20 +103,20 @@ Chevron: Initial seed funding.
 
 1. What version of Unity are you working on for this project?
 
-Unity 6 LTS.
+> >Unity 6 LTS.
 
 2. What Unity license are you using in creating this project?
 
-Educational.
+> >Educational.
 
 3. What hardware is necessary for audiences to experience your project:
 
-PC or mobile device with moderate specifications to run Unity-based simulations.
+> >PC or mobile device with moderate specifications to run Unity-based simulations.
 
 4. Please describe briefly the use of Unity in your project.
 
-Unity serves as the foundation for our game, enabling real-time visualization of carbon capture strategies and their impact. The engine is used to create dynamic environments, implement strategic gameplay, and integrate research-based data on carbon storage solutions.
+> >Unity serves as the foundation for our game, enabling real-time visualization of carbon capture strategies and their impact. The engine is used to create dynamic environments, implement strategic gameplay, and integrate research-based data on carbon storage solutions.
 
 5. Please describe briefly the technical challenges that your project is facing.
 
-A major challenge is ensuring that the game runs efficiently on lower-end hardware, making it accessible to a broad audience, specifically underfunded elementary schools in our home state of Oklahoma. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward.
+> >A major challenge is ensuring that the game runs efficiently on lower-end hardware, making it accessible to a broad audience, specifically underfunded elementary schools in our home state of Oklahoma. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward.
