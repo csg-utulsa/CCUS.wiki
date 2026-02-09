@@ -80,7 +80,7 @@ Enter "N/A" if you are not a nonprofit and don't have a fiscal sponsor. If you d
 12. Please provide a link to a project sample, trailer, or walk-through:
 Video sample should be no longer than 2-3 minutes. Please note: Please provide an accessible link. No password-protected links will be considered.
 
-> >Unedited proof of concept:
+> >Need updated footage here.
 
 13. Share a link to a PDF of your project pitch deck:
 Please note: Please provide an accessible link. No password-protected links will be considered.
