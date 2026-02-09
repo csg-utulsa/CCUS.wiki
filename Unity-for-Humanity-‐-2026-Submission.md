@@ -4,7 +4,7 @@ _Company Name: _University of Tulsa, Department of Computer Simulation and Gamin
 1. Provide a brief biography, including your role on the project.
 [Max 650 characters, approx. 100 words ] 
 
-I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
+> > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
 Project X-Statement: Welcome to your Clean World! ...??? 
 
@@ -14,15 +14,16 @@ Project Platform: PC, Mobile
 
 1. Which of the United Nations 17 Sustainable Development Goals (SDGs) does this project target?
 
-(13) _Climate Change_
-(11) _Sustainable cities_
+> >(13) _Climate Change_
+
+> >(11) _Sustainable cities_
 
 2. Project Summary:
 Guiding questions: Does the applicant explain why the project matters? Does the project appear unique/innovative? Is the project clear/easy to understand? Does this project grab your attention and inspire you? Is there a long-term vision for this project? [Max 1,250 characters, approx. 250 words]
 
-Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life. 
+> >Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life. 
 
-Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.
+> >Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.
 
 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
 Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]
