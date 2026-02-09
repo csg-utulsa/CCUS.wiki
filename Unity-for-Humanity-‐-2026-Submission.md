@@ -1,8 +1,12 @@
-# ### **Team Overview**
+# **Team Overview**
 
 University of Tulsa
 Department of Computer Simulation and Gaming (CSG) 
 _CSG Website: utulsa.edu/gaming_
+
+
+***
+
 
 1. Provide a brief biography, including your role on the project.
 [Max 650 characters, approx. 100 words ] 
