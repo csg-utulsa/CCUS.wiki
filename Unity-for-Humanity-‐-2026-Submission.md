@@ -1,6 +1,5 @@
-### **Team Overview**
+# ### **Team Overview**
 
-## Company Name:
 University of Tulsa
 Department of Computer Simulation and Gaming (CSG) 
 _CSG Website: utulsa.edu/gaming_
