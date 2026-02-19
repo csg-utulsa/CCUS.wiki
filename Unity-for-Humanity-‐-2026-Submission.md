@@ -15,8 +15,7 @@ _CSG Website: utulsa.edu/gaming_
 
 > > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
-> > My name is Ava Boswell and I’m the lead 3D modeler and assistant game designer for Clean World. I’ve been on this project for a year and a half. 
-
+> > My name is Ava Boswell and I’m the lead 3D modeler and assistant game designer for Clean World. I’ve been on this project for a year and a half and have seen it from broken concept to nearly-complete game. I’ve worked in 3D modeling software for upwards of six years and have brought that knowledge onboard to optimize for web development. The impact of Clean World has become tangible to me through watching our play-testers enjoy the game and it’s incredibly important to me that this project is fully realized, even if we must continue as a two-person team. 
 
 Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building sustainable city. Good luck cleaning up your world!
 
