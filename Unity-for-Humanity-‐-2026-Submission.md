@@ -15,7 +15,7 @@ _CSG Website: utulsa.edu/gaming_
 
 > > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
-Project X-Statement: As a time traveler, you already know how climate change is going to affect your city. Sent back one hundred years, you are tasked with preventing climate catastrophe 
+Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building a clean and sustainable city! 
 
 Project Website: Itch.io
 
