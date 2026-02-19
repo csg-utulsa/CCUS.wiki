@@ -37,7 +37,7 @@ _[Max 650 characters, approx. 100 words ]_
 
 **Project Website:** 
 
-[[Clean World](https://csgutulsa.itch.io/ccus-game)](https://csgutulsa.itch.io/ccus-game)
+[https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
 
 **Project Platform:** 
 PC, Mobile
