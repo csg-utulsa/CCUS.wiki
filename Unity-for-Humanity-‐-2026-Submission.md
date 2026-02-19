@@ -15,7 +15,7 @@ _CSG Website: utulsa.edu/gaming_
 
 > > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
-Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building a clean and sustainable city! 
+Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building sustainable city. Good luck cleaning up your world!
 
 Project Website: Itch.io
 
@@ -32,6 +32,8 @@ Guiding questions: Does the applicant explain why the project matters? Does the 
 
 > >Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life. 
 
+> >Clean World, due to its platform and gameplay, is widely accessible and will allow it to be played by young students all across Oklahoma. The heart of this game is to educate young students about the importance of carbon capture— not through demonizing modern life, but by encouraging balance between modernity and environmentalism. To do that, Clean World has to be fun. Any old run of the mill educational game can get across the severity of our climate crisis, but Clean World’s framework is designed to sprinkle in 
+
 > >Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.
 
 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
@@ -42,11 +44,11 @@ Guiding questions: How does the project align with the UN Sustainable developmen
 4. Inclusion summary:
 Guiding questions: Does the creators, the project, audience, or key stakeholders reflect a diversity of experiences and backgrounds? Does the project have a connection to the community and audience they are representing or serving through their work? Is distribution of the project accessible to the target audience? Does the project feel respectful and empowering to the target audience? [Max 1,250 characters, approx. 250 words]
 
-> >The project team comprises a diverse group of undergraduate University of Tulsa students with interdisciplinary backgrounds, ensuring multiple perspectives in development. Our target audience is fifth graders in public elementary schools in Oklahoma. The game will be freely available as an educational tool, ensuring accessibility for these learners in often underfunded areas. The project is designed to be culturally inclusive, providing insights into CCUS strategies implemented by various communities worldwide to battle climate change.
+> >The project team comprises a diverse group of undergraduate University of Tulsa students with interdisciplinary backgrounds, ensuring multiple perspectives in development. Our target audience is fifth graders in public elementary schools in Oklahoma. The game will be freely available as an educational tool, ensuring accessibility for these learners in often underfunded areas.
 
 5. Project budget:
 
-> >Estimated total budget $75,000.
+> >Estimated total budget $15,000.
 
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
@@ -64,7 +66,7 @@ What milestones have you reached, and what are your next steps?
 
 9. Anticipated project completion date:
 
-> >May 2026
+> >August 2026
 
 10. Key collaborators or organizational partners:
 (For example, funders, fiscal sponsors, nonprofit partners, etc.)
@@ -125,4 +127,4 @@ If so, please name the organizations and the amount funded:
 
 5. Please describe briefly the technical challenges that your project is facing.
 
-> >A major challenge is ensuring that the game runs efficiently on lower-end hardware, making it accessible to a broad audience, specifically underfunded elementary schools in our home state of Oklahoma. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward.
+> >A major challenge is ensuring that the game runs efficiently on lower-end hardware, making it accessible to a broad audience, specifically underfunded elementary schools in our home state of Oklahoma. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward. 
