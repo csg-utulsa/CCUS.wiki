@@ -15,6 +15,9 @@ _CSG Website: utulsa.edu/gaming_
 
 > > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
+> > My name is Ava Boswell and I’m the lead 3D modeler and assistant game designer for Clean World. I’ve been on this project for a year and a half. 
+
+
 Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building sustainable city. Good luck cleaning up your world!
 
 Project Website: Itch.io
@@ -39,21 +42,26 @@ Guiding questions: Does the applicant explain why the project matters? Does the 
 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
 Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]
 
-> >Our project aligns with UN Sustainable Development Goals by promoting climate education and sustainable urban planning. Through interactive gameplay, players will develop a deeper understanding of carbon management and the importance of CCUS in addressing climate change. The game is designed as a 20-minute learning module for outreach workshops, emphasizing engagement through simulation-based learning. Research has been conducted to ensure scientific accuracy, and we plan to incorporate data-driven feedback mechanisms to assess the educational impact on players.
+> >The sole purpose of Clean World is to instill in elementary schoolers an awareness toward carbon capture, especially in underfunded public schools in Oklahoma where education on the subject is shallow and often simply demonizes carbon emissions without exploring the complications imposed on regulation by modern life. We don’t expect every fifth grader that plays Clean World to start campaigning in the street for nuclear energy, but every playtester we have had said Clean World gave them a better understanding of carbon capture. There’s no doubt that children hear about the danger of global warming, either from their school, parents, or the news. Even as an adult, global warming scares me and often makes me feel helpless. Clean World strives to inform students about the technology being developed to battle climate change, and in turn, give them hope that things are being done to improve our planet and that people do care about the world. 
+
+> >Our playtesters, though few at this moment, report feeling more active and interested in environmental issues. That’s what knowledge can do for students. Knowing about their world helps them feel more at home in it, and will hopefully encourage them to stay more engaged with environmentalism as they grow up. In small Oklahoma public schools, 
 
 4. Inclusion summary:
 Guiding questions: Does the creators, the project, audience, or key stakeholders reflect a diversity of experiences and backgrounds? Does the project have a connection to the community and audience they are representing or serving through their work? Is distribution of the project accessible to the target audience? Does the project feel respectful and empowering to the target audience? [Max 1,250 characters, approx. 250 words]
 
-> >The project team comprises a diverse group of undergraduate University of Tulsa students with interdisciplinary backgrounds, ensuring multiple perspectives in development. Our target audience is fifth graders in public elementary schools in Oklahoma. The game will be freely available as an educational tool, ensuring accessibility for these learners in often underfunded areas.
+> >As someone who went through the Oklahoma public school system and came out the other side largely ignorant of humanity’s climate crisis, Clean World is what I wish I had as a kid. 
+
+> >Clean World is web-based: if students have a device and it can connect to the internet, they can play our game. The game is currently laptop and iPad compatible, but we are working on phone compatibility, too. This allows for a broad range of students to play the game in the classroom, but also outside of it if they want to move into the later stages of Clean World, which takes longer than a class period. Most of our play-testers end up playing the game for around three hours in its current state; we project that if a student does similarly, they will cultivate a feeling of individual responsibility toward the issue of climate change because they chose to play on their own, rather than at the behest of their teacher. 
+
 
 5. Project budget:
 
-> >Estimated total budget $15,000.
+> >Estimated total budget $10,000.
 
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
 
-> >$15,000.
+> >$10,000.
 
 7. What stage of production is the project currently in?
 
