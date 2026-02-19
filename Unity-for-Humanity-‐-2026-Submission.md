@@ -32,7 +32,7 @@ Guiding questions: Does the applicant explain why the project matters? Does the 
 
 > >Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life. 
 
-> >Clean World, due to its platform and gameplay, is widely accessible and will allow it to be played by young students all across Oklahoma. The heart of this game is to educate young students about the importance of carbon capture— not through demonizing modern life, but by encouraging balance between modernity and environmentalism. To do that, Clean World has to be fun. Any old run of the mill educational game can get across the severity of our climate crisis, but Clean World’s framework is designed to sprinkle in 
+> > Clean World, due to its platform and gameplay, is widely accessible and will allow it to be played by young students all across Oklahoma. The heart of this game is to educate young students about the importance of carbon capture— not through demonizing modern life, but by encouraging balance between modernity and environmentalism. To do that, Clean World has to be fun. Any old run of the mill educational game can get across the severity of our climate crisis, but Clean World’s framework is inspired by games that have an audience with elementary school students solely because they are fun. First and foremost, we want all players to have a positive experience with our game, regardless of educational value. Learning comes naturally when students enjoy what they are doing, and Clean World simply sets up a low-stakes environment where they can explore the effects of excessive carbon emissions. Clean World follows the format of a city-builder, which our play-testers have found intuitive. 
 
 > >Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.
 
@@ -53,7 +53,7 @@ Guiding questions: Does the creators, the project, audience, or key stakeholders
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
 
-> >$75,000.
+> >$15,000.
 
 7. What stage of production is the project currently in?
 
