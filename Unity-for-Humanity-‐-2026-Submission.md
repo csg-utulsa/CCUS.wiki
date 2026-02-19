@@ -74,16 +74,38 @@ Guiding questions: Does the applicant explain why the project matters? Does the 
 ### 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
 Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]
 
-> >The sole purpose of Clean World is to instill in elementary schoolers an awareness toward carbon capture, especially in underfunded public schools in Oklahoma where education on the subject is shallow and often simply demonizes carbon emissions without exploring the complications imposed on regulation by modern life. We don’t expect every fifth grader that plays Clean World to start campaigning in the street for nuclear energy, but every playtester we have had said Clean World gave them a better understanding of carbon capture. There’s no doubt that children hear about the danger of global warming, either from their school, parents, or the news. Even as an adult, global warming scares me and often makes me feel helpless. Clean World strives to inform students about the technology being developed to battle climate change, and in turn, give them hope that things are being done to improve our planet and that people do care about the world. 
+>[!NOTE]
+> **REWORKED AND EMPHASIZED THE IMPACT OF UN SUSTAINABLE DEVELOPMENT GOALS**
+>
+> ~~The sole purpose of Clean World is to instill in elementary schoolers an awareness toward carbon capture, especially in underfunded public schools in Oklahoma where education on the subject is shallow and often simply demonizes carbon emissions without exploring the complications imposed on regulation by modern life. We don’t expect every fifth grader that plays Clean World to start campaigning in the street for nuclear energy, but every playtester we have had said Clean World gave them a better understanding of carbon capture. There’s no doubt that children hear about the danger of global warming, either from their school, parents, or the news. Even as an adult, global warming scares me and often makes me feel helpless. Clean World strives to inform students about the technology being developed to battle climate change, and in turn, give them hope that things are being done to improve our planet and that people do care about the world.~~
+>
+> ~~Our playtesters, though few at this moment, report feeling more active and interested in environmental issues. That’s what knowledge can do for students. Knowing about their world helps them feel more at home in it, and will hopefully encourage them to stay more engaged with environmentalism as they grow up. In small Oklahoma public schools,~~
 
-> >Our playtesters, though few at this moment, report feeling more active and interested in environmental issues. That’s what knowledge can do for students. Knowing about their world helps them feel more at home in it, and will hopefully encourage them to stay more engaged with environmentalism as they grow up. In small Oklahoma public schools, 
 
-4. Inclusion summary:
+> The primary social impact goal of Clean World is to increase awareness and understanding of carbon capture, usage, and storage (CCUS) among elementary school students, particularly in underfunded public schools in Oklahoma where climate education is limited. The game aligns with **UN Sustainable Development Goals 4 (Quality Education), 11 (Sustainable Cities and Communities), and 13 (Climate Action)** by providing an interactive, research-based city-building simulation that teaches students how urban development decisions affect emissions, energy use, and environmental sustainability.
+>
+>Through gameplay, students make strategic decisions that balance economic growth with environmental responsibility, directly experiencing the consequences of urban planning choices on their city’s sustainability. Measurable outcomes include tracking engagement with CCUS decisions, completion of key milestones, and pre- and post-game surveys assessing knowledge gain and interest in environmental issues.
+>
+> Playtests indicate that students report increased curiosity, understanding, and motivation to explore climate solutions. By turning abstract climate science into an accessible, interactive experience, Clean World fosters environmental literacy, systems thinking, and a sense of empowerment, helping students develop the knowledge and confidence to consider sustainable choices as they grow into informed citizens.
+
+#
+
+### 4. Inclusion summary:
 Guiding questions: Does the creators, the project, audience, or key stakeholders reflect a diversity of experiences and backgrounds? Does the project have a connection to the community and audience they are representing or serving through their work? Is distribution of the project accessible to the target audience? Does the project feel respectful and empowering to the target audience? [Max 1,250 characters, approx. 250 words]
 
-> >As someone who went through the Oklahoma public school system and came out the other side largely ignorant of humanity’s climate crisis, Clean World is what I wish I had as a kid. 
+> [!NOTE]
+> **I'VE REWORKED THIS AND ADDED THE INCLUSION STUFF FROM THE PITCH DECK**
+> ~~As someone who went through the Oklahoma public school system and came out the other side largely ignorant of humanity’s climate crisis, Clean World is what I wish I had as a kid.~~
+> 
+> ~~Clean World is web-based: if students have a device and it can connect to the internet, they can play our game. The game is currently laptop and iPad compatible, but we are working on phone compatibility, too. This allows for a broad range of students to play the game in the classroom, but also outside of it if they want to move into the later stages of Clean World, which takes longer than a class period. Most of our play-testers end up playing the game for around three hours in its current state; we project that if a student does similarly, they will cultivate a feeling of individual responsibility toward the issue of climate change because they chose to play on their own, rather than at the behest of their teacher.~~
 
-> >Clean World is web-based: if students have a device and it can connect to the internet, they can play our game. The game is currently laptop and iPad compatible, but we are working on phone compatibility, too. This allows for a broad range of students to play the game in the classroom, but also outside of it if they want to move into the later stages of Clean World, which takes longer than a class period. Most of our play-testers end up playing the game for around three hours in its current state; we project that if a student does similarly, they will cultivate a feeling of individual responsibility toward the issue of climate change because they chose to play on their own, rather than at the behest of their teacher. 
+> Clean World was inspired by our team’s experience in Oklahoma public schools, where climate education is limited. The game is designed to reach 5th graders in underfunded rural schools, including those living in poverty (1 in 5 children in Oklahoma). Clean World is web-based and currently compatible with laptops and iPads, with phone support in development, ensuring broad accessibility both in the classroom and at home. We are optimizing the game to run on low-end devices such as Chromebooks and tablets, so all students can engage fully regardless of technology resources.
+>
+>The project reflects Oklahoma’s strong local connection to wildlife and natural areas, leveraging students’ existing environmental passion while introducing them to the less-visible but critical issue of carbon pollution. By allowing students to explore city-building, make strategic decisions, and see the consequences of their actions, Clean World empowers them to take ownership of learning about climate solutions. Playtesting and classroom trials indicate that students engage voluntarily for hours, suggesting the game fosters intrinsic motivation and agency rather than passive instruction.
+>
+>Through the team’s classroom experience, intentional design, and technical accessibility, Clean World aims to **educate, inspire, and empower a diverse group of students**, bridging gaps in environmental literacy and giving students tools to make informed choices about the world they inhabit.
+
+#
 
 
 5. Project budget:
