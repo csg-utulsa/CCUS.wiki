@@ -73,7 +73,7 @@ What milestones have you reached, and what are your next steps?
 
 9. Anticipated project completion date:
 
-> >August 2026
+> >December 2026
 
 10. Key collaborators or organizational partners:
 (For example, funders, fiscal sponsors, nonprofit partners, etc.)
