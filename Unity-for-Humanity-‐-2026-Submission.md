@@ -35,12 +35,9 @@ _[Max 650 characters, approx. 100 words ]_
 > As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing a climate catastrophe by building a sustainable city. Good luck cleaning up your world!
 >
 
-**Project Website:** 
+**Project Website:** [https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
 
-[https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
-
-**Project Platform:** 
-PC, Mobile
+**Project Platform:** PC, Mobile
 
 ---
 ## Project Questions
