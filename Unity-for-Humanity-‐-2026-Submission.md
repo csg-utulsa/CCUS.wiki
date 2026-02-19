@@ -108,9 +108,21 @@ Guiding questions: Does the creators, the project, audience, or key stakeholders
 #
 
 
-5. Project budget:
+### 5. Project budget:
 
-> >Estimated total budget $10,000.
+Category | Item Description | Unity Grant Request | Partner / Institutional Contributions
+-- | -- | -- | --
+Infrastructure | 6 high-end workstations to support student development and on-campus CCUS demo/playtesting workshops | $18,000 | $5,000 (Lab space & TU IT support)
+Student Support | Stipends for 4 students ($2,000 each). TU covers 2 students ($4k), Unity request funds the other 2 ($4k) | $4,000 | $4,000 (TU TURC Program)
+Student Development (In-Kind) | Extra student hours beyond stipend + volunteer contributions supporting development, testing, and refinement | $0 | $4,450+ (Estimated value of extra hours)
+Faculty Oversight (In-Kind) | PI & Game Director mentorship: milestone tracking, technical guidance, integration of research into gameplay | $0 | $7,000 (TU CSG Program)
+Validation / Impact Measurement | Surveys, workshop materials, and playtesting logistics for on-campus K–12 demo sessions | $2,000 | $3,000 (Tulsa Fab Lab in-kind)
+Software & Ops | Version control (Git LFS) and specialized Unity Asset Store plugins | $0 | $2,000 (TU CSG Program)
+TOTAL |   | $24,000 | $25,450+
+
+
+#
+
 
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
