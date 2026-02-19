@@ -10,35 +10,69 @@ _CSG Website: utulsa.edu/gaming_
 ***
 
 
-1. Provide a brief biography, including your role on the project.
-[Max 650 characters, approx. 100 words ] 
+### 1. Provide a brief biography, including your role on the project.
+_[Max 650 characters, approx. 100 words ]_
 
-> > I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.
 
-> > My name is Ava Boswell and I’m the lead 3D modeler and assistant game designer for Clean World. I’ve been on this project for a year and a half and have seen it from broken concept to nearly-complete game. I’ve worked in 3D modeling software for upwards of six years and have brought that knowledge onboard to optimize for web development. The impact of Clean World has become tangible to me through watching our play-testers enjoy the game and it’s incredibly important to me that this project is fully realized, even if we must continue as a two-person team. 
+> > ~~I’ll be mentoring the CSG student development team on the CCUS project, guiding a diverse group of students from freshmen to seniors. As a Unity Education Ambassador, I bring expertise in XR technologies, AI-driven simulations, and immersive digital experiences. I aim to foster collaboration, innovation, and skill-building as the team works on the game. Through hands-on mentorship, I’ll focus on teamwork, creativity, and problem-solving, helping students gain valuable industry insights and hands-on experience in cutting-edge game development.~~
+#
+> [!NOTE]
+> **PLACE IN PITCH DECK**
+>
+> My name is Ava Boswell, and I’m the lead 3D modeler and assistant game designer for Clean World. I’ve been on this project for a year and a half and have seen it from broken concept to nearly-complete game. I’ve worked in 3D modeling software for upwards of six years and have brought that knowledge on board to optimize for web development. The impact of Clean World has become tangible to me through watching our play-testers enjoy the game, and it’s incredibly important to me that this project is fully realized, even if we must continue as a two-person team. 
+>
+#
+> I am a Professor and Program Coordinator of Oklahoma’s #1-ranked Computer Simulation & Gaming program at the University of Tulsa, with 20 years of experience in game design, interactive systems, and Unity production workflows. I have served as Principal Investigator and Game Director on multiple student research projects, guiding teams to produce vertical slices and functional prototypes presented at IEEE and Blender conferences. Currently, I lead the CCUS initiative, overseeing student developers, production milestones, and best practices to advance a vertical slice into a scalable, climate-focused educational game for K–12 deployment.
 
-Project X-Statement: As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing climate catastrophe by building sustainable city. Good luck cleaning up your world!
+---
+### 2. General Project Info
 
-Project Website: Itch.io
+**Project X-Statement:** 
 
-Project Platform: PC, Mobile
+> [!WARNING]
+> **ARE WE STILL GOING WITH THIS, BECAUSE IT'S NOT REALLY IMPLEMENTED?**
+>
+> As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing a climate catastrophe by building a sustainable city. Good luck cleaning up your world!
+>
 
-1. Which of the United Nations 17 Sustainable Development Goals (SDGs) does this project target?
+**Project Website:** 
 
-> >(13) _Climate Change_
+[[Clean World](https://csgutulsa.itch.io/ccus-game)](https://csgutulsa.itch.io/ccus-game)
 
-> >(11) _Sustainable cities_
+**Project Platform:** 
+PC, Mobile
+
+---
+## Project Questions
+
+### 1. Which of the United Nations 17 Sustainable Development Goals (SDGs) does this project target?
+
+> (13) _Climate Change_
+
+> (11) _Sustainable cities_
+
+# 
 
 2. Project Summary:
 Guiding questions: Does the applicant explain why the project matters? Does the project appear unique/innovative? Is the project clear/easy to understand? Does this project grab your attention and inspire you? Is there a long-term vision for this project? [Max 1,250 characters, approx. 250 words]
+>[!NOTE]
+> **I have combined all this** 
+>
+> ~~Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life.~~
+>
+> ~~Clean World, due to its platform and gameplay, is widely accessible and will allow it to be played by young students all across Oklahoma. The heart of this game is to educate young students about the importance of carbon capture— not through demonizing modern life, but by encouraging balance between modernity and environmentalism. To do that, Clean World has to be fun. Any old run of the mill educational game can get across the severity of our climate crisis, but Clean World’s framework is inspired by games that have an audience with elementary school students solely because they are fun. First and foremost, we want all players to have a positive experience with our game, regardless of educational value. Learning comes naturally when students enjoy what they are doing, and Clean World simply sets up a low-stakes environment where they can explore the effects of excessive carbon emissions. Clean World follows the format of a city-builder, which our play-testers have found intuitive.~~
+>
+> ~~Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.~~
 
-> >Carbon capture, usage, and storage (CCUS) is widely seen as a vital element of the global effort to combat human-induced climate change. Exploring this concept is the main goal behind our game. The game employs an engaging city building simulation to immerse students in the complexities of urban development and its environmental consequences. Players will need to carefully weigh the advantages and disadvantages of balancing economic growth and environmental responsibility. Players will be able to see the consequences of their decisions play out in front of them and correlate the elements in the game with their real life. 
+> Clean World is an educational city-building simulation designed to teach young students about the environmental impact of carbon emissions and the role of carbon capture, usage, and storage (CCUS) in mitigating climate change. Players build and manage a city, making strategic decisions that balance economic growth with environmental responsibility. The game provides immediate, visible feedback on how choices affect emissions, energy use, and urban sustainability, helping students connect in-game decisions to real-world consequences.
+> 
+> What sets Clean World apart is its focus on **fun and accessibility**: the game is designed for elementary and middle school students, prioritizing engagement so learning happens naturally through exploration and experimentation rather than lectures or abstract concepts. Its framework draws inspiration from popular city-building games, providing intuitive mechanics that allow players to experiment with CCUS technologies in a low-stakes environment.
+> 
+> The project is **research-driven and production-ready**, with a vertical slice that represents all core mechanics and themes of the final game. Clean World is scalable and adaptable for use in K–12 classrooms, after-school programs, and educational workshops, including deployment through the Tulsa Fab Lab. By combining **interactive gameplay, real-world data, and enjoyable mechanics**, Clean World aims to spark curiosity, foster environmental literacy, and inspire the next generation to understand and engage with climate solutions.
 
-> > Clean World, due to its platform and gameplay, is widely accessible and will allow it to be played by young students all across Oklahoma. The heart of this game is to educate young students about the importance of carbon capture— not through demonizing modern life, but by encouraging balance between modernity and environmentalism. To do that, Clean World has to be fun. Any old run of the mill educational game can get across the severity of our climate crisis, but Clean World’s framework is inspired by games that have an audience with elementary school students solely because they are fun. First and foremost, we want all players to have a positive experience with our game, regardless of educational value. Learning comes naturally when students enjoy what they are doing, and Clean World simply sets up a low-stakes environment where they can explore the effects of excessive carbon emissions. Clean World follows the format of a city-builder, which our play-testers have found intuitive. 
+# 
 
-> >Clean World is an educational simulation designed to engage players in understanding the environmental impact of carbon emissions and exploring real-world CCUS solutions. Players must make strategic decisions on implementing CCUS technologies to mitigate carbon pollution in a city they build from the ground up. The game integrates research-backed climate data and aims to provide an interactive and accessible learning experience. The project is nearing completion, with a prototype that represents all core mechanics and themes that will be present in the final publication, if in an unrefined state.
-
-3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
+### 3. Impact summary: What are the social impact goals of your project and how will you achieve these goals?
 Guiding questions: How does the project align with the UN Sustainable development goals they selected? Does the project have clear social impact goals or call to action? Does the applicant project outcomes that are measurable? Does the applicant have a proven track record or research-based evidence for their desired impact? [Max 1,250 characters, approx. 250 words]
 
 > >The sole purpose of Clean World is to instill in elementary schoolers an awareness toward carbon capture, especially in underfunded public schools in Oklahoma where education on the subject is shallow and often simply demonizes carbon emissions without exploring the complications imposed on regulation by modern life. We don’t expect every fifth grader that plays Clean World to start campaigning in the street for nuclear energy, but every playtester we have had said Clean World gave them a better understanding of carbon capture. There’s no doubt that children hear about the danger of global warming, either from their school, parents, or the news. Even as an adult, global warming scares me and often makes me feel helpless. Clean World strives to inform students about the technology being developed to battle climate change, and in turn, give them hope that things are being done to improve our planet and that people do care about the world. 
