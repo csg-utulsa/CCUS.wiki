@@ -127,7 +127,7 @@ TOTAL |   | $24,000 | $25,450+
 6. Funding request:
 How much funding are you requesting? (Maximum: $100,000 USD) 
 
-> >$10,000.
+> >$24,000.
 
 7. What stage of production is the project currently in?
 
