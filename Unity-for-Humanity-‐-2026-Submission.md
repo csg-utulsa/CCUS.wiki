@@ -35,6 +35,9 @@ _[Max 650 characters, approx. 100 words ]_
 > As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing a climate catastrophe by building a sustainable city. Good luck cleaning up your world!
 >
 
+**Alternative Project X-Statement:**
+> Clean World is a game for kids about building a world with net-negative carbon emissions. Kids can rapidly expand their adorable city while learning how to keep it carbon-clean.
+
 **Project Website:** [https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
 
 **Project Platform:** PC, Mobile
