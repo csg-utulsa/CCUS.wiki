@@ -36,7 +36,7 @@ _[Max 650 characters, approx. 100 words ]_
 >
 
 **Alternative Project X-Statement:**
-> Clean World is a game for kids about building a world with net-negative carbon emissions. Kids can rapidly expand their adorable city while learning how to keep it carbon-clean.
+> Clean World is a game for kids about building a world with net-negative carbon emissions. They rapidly expand their adorable city while learning how to keep it carbon-negative. The world needs you -- go make it a cleaner place!
 
 **Project Website:** [https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
 
