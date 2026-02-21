@@ -49,11 +49,11 @@ _[Max 650 characters, approx. 100 words ]_
 
 ### 1. Which of the United Nations 17 Sustainable Development Goals (SDGs) does this project target?
 
-> (4) _Quality Education_
-> 
+
 > (13) _Climate Change_
->
-> (11) _Sustainable cities_
+> (4) _Quality Education_
+> (10) _Reduced Ineqaulities_
+
 
 # 
 
