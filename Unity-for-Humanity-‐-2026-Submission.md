@@ -179,7 +179,7 @@ Enter "N/A" if you are not a nonprofit and don't have a fiscal sponsor. If you d
 12. Please provide a link to a project sample, trailer, or walk-through:
 Video sample should be no longer than 2-3 minutes. Please note: Please provide an accessible link. No password-protected links will be considered.
 
-> https://drive.google.com/file/d/11P91SOlUu-ZjWwtvG73KDuPbeRehY5yZ/view
+> https://drive.google.com/file/d/1d0B589yYFwyaklBKQqg3hZApp0iYA7Br/view?usp=sharing
 
 #
 
@@ -188,7 +188,7 @@ Video sample should be no longer than 2-3 minutes. Please note: Please provide a
 Please note: Please provide an accessible link. No password-protected links will be considered.
 _NEW REQUIREMENT: Please do not submit more than 10 slides._
 
-> 
+> https://drive.google.com/file/d/1acD_bMIbkwzUdqeScRPerRT12RHPEemt/view?usp=sharing
 
 #
 
@@ -208,8 +208,8 @@ _NEW REQUIREMENT: Please do not submit more than 10 slides._
 16. Has your project received financial support from any other organizations?
 If so, please name the organizations and the amount funded:
 
-> - Chevron (initial seed funding)
-> - University of Tulsa (primary funding source
+- Chevron (initial seed funding)
+- University of Tulsa (primary funding source
 
 
 ***
