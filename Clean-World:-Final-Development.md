@@ -6,7 +6,7 @@
 * Single Placement Tiles
 
 ### Things To Do:
-* Organize coding
+* Organize coding: Rebuild Tile System
 * Fix Tile Editor
 * Overhaul GitHub
 * Merge Active Branch (6.2-Testing-Graydon's-Edits) into Main.
