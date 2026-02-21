@@ -3,3 +3,9 @@
 * More rewards for carbon-negativity
 * More Clean / Natural Tiles
 * Biomes
+* Single Placement Tiles
+
+### Things To Do:
+* Organize coding
+* Fix Tile Editor
+* Overhaul GitHub
