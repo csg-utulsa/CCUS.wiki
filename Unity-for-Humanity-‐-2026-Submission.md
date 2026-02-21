@@ -145,9 +145,11 @@ What milestones have you reached, and what are your next steps?
 
 > ~~We have completed a fully functional prototype that represents our vision for the project, it just needs balancing and refinement. The next steps involve expanding the technical framework to broaden the scope of the game, refining user interaction and implementing feedback received from play testers, and improving the educational narrative. Future milestones include reimaging the UI, visual style, and collecting more player feedback, specifically from our target audience.~~
 
-> The project is currently in the production phase. Core systems are fully implemented, the primary gameplay loop is functional, and the game now consists of a small, multi-level playable experience. The technical framework supports content expansion, and the project has progressed beyond prototype validation into active content development and refinement.
+> The project is currently in the **production phase**. Core systems are fully implemented, the primary gameplay loop is functional, and the game now consists of a **small, multi-level playable experience**. The technical framework supports content expansion, and the project has moved beyond prototype validation into **active content development and refinement**.
 >
-> By May, under current funding, we will have a complete small-scale, multi-level game experience with integrated audio, expanded environments, NPC interactions, and refined UI systems.
+> Under current funding, which runs through **May 2026**, we will deliver a **complete small-scale, limited-feature game** with integrated audio, expanded environments, NPC interactions, and refined UI systems. **Next steps** include finalizing system balancing, refining onboarding and educational content, polishing the UI, conducting targeted playtesting, and optimizing performance for low-end devices.
+>
+> With **additional funding**, the project could expand into a **fully-featured, multi-level game** with additional gameplay mechanics, levels, animations, and extended educational content, providing a richer, more polished experience for students.
 
 #
 
