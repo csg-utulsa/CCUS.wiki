@@ -29,14 +29,16 @@ _[Max 650 characters, approx. 100 words ]_
 
 **Project X-Statement:** 
 
-> [!WARNING]
-> **ARE WE STILL GOING WITH THIS, BECAUSE IT'S NOT REALLY IMPLEMENTED?**
->
-> As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing a climate catastrophe by building a sustainable city. Good luck cleaning up your world!
+> ~~As a time traveler, you already know how climate change is going to negatively impact your world. Sent back one hundred years, you are tasked with preventing a climate catastrophe by building a sustainable city. Good luck cleaning up your world!~~
 >
 
-**Alternative Project X-Statement:**
-> Clean World is a game for kids about building a world with net-negative carbon emissions. They rapidly expand their adorable city while learning how to keep it carbon-negative. Now go plant some trees!
+> [!NOTE]
+> **REWORKED A LITTLE**
+> ~~Clean World is a game for kids about building a world with net-negative carbon emissions. They rapidly expand their adorable city while learning how to keep it carbon-negative. Now go plant some trees!~~
+
+> Plant Trees, Power Cities, and Build a Clean World! 
+> Clean World is an educational city-building game where kids design and grow a vibrant, carbon-neutral city. Players expand their city, make strategic choices about energy and carbon management, and see in real time how their decisions impact emissions. 
+
 
 **Project Website:** [https://csgutulsa.itch.io/ccus-game](https://csgutulsa.itch.io/ccus-game)
 
