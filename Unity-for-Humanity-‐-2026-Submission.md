@@ -136,49 +136,75 @@ How much funding are you requesting? (Maximum: $100,000 USD)
 
 > >Production.
 
+#
+
 8. Please describe your production stage in more detail.
 What milestones have you reached, and what are your next steps?
 
-> >We have completed a fully functional prototype that represents our vision for the project, it just needs balancing and refinement. The next steps involve expanding the technical framework to broaden the scope of the game, refining user interaction and implementing feedback received from play testers, and improving the educational narrative. Future milestones include reimaging the UI, visual style, and collecting more player feedback, specifically from our target audience.
+> ~~We have completed a fully functional prototype that represents our vision for the project, it just needs balancing and refinement. The next steps involve expanding the technical framework to broaden the scope of the game, refining user interaction and implementing feedback received from play testers, and improving the educational narrative. Future milestones include reimaging the UI, visual style, and collecting more player feedback, specifically from our target audience.~~
+
+> The project is currently in the production phase. Core systems are fully implemented, the primary gameplay loop is functional, and the game now consists of a small, multi-level playable experience. The technical framework supports content expansion, and the project has progressed beyond prototype validation into active content development and refinement.
+>
+> By May, under current funding, we will have a complete small-scale, multi-level game experience with integrated audio, expanded environments, NPC interactions, and refined UI systems.
+
+#
 
 9. Anticipated project completion date:
 
-> >December 2026
+> May 2026 or 2027
+
+# 
 
 10. Key collaborators or organizational partners:
 (For example, funders, fiscal sponsors, nonprofit partners, etc.)
 
-> >* Chevron (Initial Seed Funding)
-> >* Fab Lab Tulsa (Project Stakeholder & Outreach Partner)
+> - Chevron:  Provided initial seed funding to launch project development
+> - Fab Lab Tulsa: Strategic outreach and community engagement partner
+> - University of Tulsa: Primary funding source and institutional home of the project
+
+#
 
 11. If your project is not operated by a U.S. 501(c)(3) nonprofit, please name your fiscal sponsor here.
 Enter "N/A" if you are not a nonprofit and don't have a fiscal sponsor. If you don't have a fiscal sponsor, we will provide one for you.
 
 > >N/A.
 
+
+#
+
 12. Please provide a link to a project sample, trailer, or walk-through:
 Video sample should be no longer than 2-3 minutes. Please note: Please provide an accessible link. No password-protected links will be considered.
 
-> > https://github.com/user-attachments/assets/35dc74f3-9048-4a3e-8d76-c86248b45efc
+> https://drive.google.com/file/d/11P91SOlUu-ZjWwtvG73KDuPbeRehY5yZ/view
+
+#
+
 
 13. Share a link to a PDF of your project pitch deck:
 Please note: Please provide an accessible link. No password-protected links will be considered.
 
-> >Not developed yet. 
+> 
+
+#
 
 14. Has this project been supported by Unity for Humanity or Unity previously?
 
-> >No.
+> No.
+
+#
 
 15. Has this project received any recognition or accolades?
-(e.g., SXSW, Games for Change, award festivals, etc.). Mention any awards, press release, or articles here.
+(e.g., SXSW, Games for Change, award festivals, etc.). Mention any awards, press releases, or articles here.
 
-> >No.
+> No.
+
+#
 
 16. Has your project received financial support from any other organizations?
 If so, please name the organizations and the amount funded:
 
-> >Chevron: Initial seed funding.
+> - Chevron (initial seed funding)
+> - University of Tulsa (primary funding source
 
 
 ***
@@ -188,20 +214,28 @@ If so, please name the organizations and the amount funded:
 
 1. What version of Unity are you working on for this project?
 
-> >Unity 6 LTS.
+> Unity 6 LTS.
+
+#
 
 2. What Unity license are you using in creating this project?
 
-> >Educational.
+> Educational.
+
+#
 
 3. What hardware is necessary for audiences to experience your project:
 
-> >PC or mobile device with moderate specifications to run Unity-based simulations.
+> PC or mobile device with moderate specifications to run Unity-based simulations.
+
+#
 
 4. Please describe briefly the use of Unity in your project.
 
-> >Unity serves as the foundation for our game, enabling real-time visualization of carbon capture strategies and their impact. The engine is used to create dynamic environments, implement strategic gameplay, and integrate research-based data on carbon storage solutions.
+> Unity serves as the backbone of Clean World, enabling real-time, interactive city-building simulations that teach students about carbon emissions and carbon capture technologies. The engine drives dynamic environments, responsive gameplay mechanics, and immediate visual feedback on player decisions, making complex CCUS concepts accessible and engaging for elementary and middle school students.
+
+#
 
 5. Please describe briefly the technical challenges that your project is facing.
 
-> >A major challenge is ensuring that the game runs efficiently on lower-end hardware, making it accessible to a broad audience, specifically underfunded elementary schools in our home state of Oklahoma. Additionally, limited access to high-performance development machines has slowed progress. Optimizing game performance and securing dedicated development workstations are priorities moving forward. 
+> A key technical challenge is ensuring Clean World runs smoothly on lower-end hardware to make it accessible to a broad audience, including under-resourced elementary schools in Oklahoma. Limited access to high-performance development machines has also slowed progress. Moving forward, our priorities are optimizing game performance and securing dedicated development workstations to support continued production.
