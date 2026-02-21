@@ -184,8 +184,9 @@ Video sample should be no longer than 2-3 minutes. Please note: Please provide a
 #
 
 
-13. Share a link to a PDF of your project pitch deck:
+13. Share a link to a PDF of your project pitch deck: 
 Please note: Please provide an accessible link. No password-protected links will be considered.
+_NEW REQUIREMENT: Please do not submit more than 10 slides._
 
 > 
 
