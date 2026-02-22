@@ -4,6 +4,7 @@
 * More Clean / Natural Tiles
 * Biomes
 * Single Placement Tiles
+* Make People & Housing work on a Per-Area Basis?
 
 ### Things To Do:
 * Organize coding: Rebuild Tile System
