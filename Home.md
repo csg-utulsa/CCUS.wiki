@@ -1,6 +1,6 @@
-Welcome to the Clean World (previously CCUS) wiki!
+Welcome to the Clean World (previously CCUS) wiki! Most of the information in this wiki is very outdated - for more up-to-date documentation on this project, please view the "Documentation" folder in the main branch.
 
-We are aiming to close out the project by April 2026.
+This project was primarily closed out in May 2026.
 
 
 <img width="636" height="575" alt="cw3" src="https://github.com/user-attachments/assets/ffaba981-5d18-4291-8103-048a76b5cd44" />
